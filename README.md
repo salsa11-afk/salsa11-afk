@@ -4,7 +4,7 @@ Software engineering student at York University's Lassonde School of Engineering
 Building now
 Rover:  Full-stack developer on the rover software team. We map the rover's surroundings in 3D with a ZED 2 stereo camera and Python on embedded Ubuntu, with a frontend to view the scan; pathfinding and self-driving controls next
 
-Arbalest Rocketry: software team lead, C on STM32
+Arbalest Rocketry: software team member
 
 Research: printable capillary structures for space agriculture
 
