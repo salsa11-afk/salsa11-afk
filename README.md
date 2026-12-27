@@ -2,7 +2,7 @@ Hi, I'm Salsabill Kaarima
 Software engineering student at York University's Lassonde School of Engineering. I build around AI, robotics and space systems, and I like getting other students building too.
 
 Building now
-Rover:  Full-stack developer on the rover software team. We map the rover's surroundings in 3D with a ZED 2 stereo camera and Python on embedded Ubuntu, with a frontend to view the scan; pathfinding and self-driving controls next
+Rover:  Full-stack developer on the rover software team
 
 Arbalest Rocketry: software team member
 
