@@ -19,3 +19,4 @@ AWS club: tech team lead
 Clay campus ambassador
 
 Want to run an agentic AI workshop with your club? Get in touch: www.linkedin.com/in/salsabill-k-25025a217
+https://salsabillkaarima.pplx.app/
